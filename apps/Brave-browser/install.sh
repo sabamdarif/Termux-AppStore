@@ -3,14 +3,14 @@
 supported_arch="aarch64"
 package_name="brave-browser"
 run_cmd="/opt/brave-browser/brave-browser --no-sandbox"
-version="v1.100.59"
+version="v1.100.62"
 app_type="distro"
 page_url="https://github.com/brave/brave-browser"
 working_dir="${distro_path}/opt"
 supported_distro="all"
 
 # SHA256 of downloaded artifact(s); verified by download_file (Part C-bis).
-sha256="a532fae8c0244d5476375e3a1a9b8d1edf2d7317978bd376e1206e0f64689933"
+sha256="20b493cccd9ba62796d82abe0a59f762d6c9799d1319f91ad0dc94e762e34e5b"
 
 if [ -z "$SELECTED_DISTRO" ]; then
 	print_failed "Error: No distro selected"

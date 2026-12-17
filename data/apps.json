@@ -17,23 +17,6 @@
     "logo_url": "https://raw.githubusercontent.com/sabamdarif/Termux-AppStore/main/apps/Antigravity/logo.png"
   },
   {
-    "app_name": "Brave browser",
-    "folder_name": "Brave-browser",
-    "description": "Brave is a free and open-source web browser developed by Brave Software, Inc. based on the Chromium web browser.",
-    "categories": [
-      "Internet"
-    ],
-    "app_type": "distro",
-    "run_cmd": "/opt/brave-browser/brave-browser --no-sandbox",
-    "supported_arch": "aarch64",
-    "version": "v1.101.63",
-    "supported_distro": "all",
-    "package_name": "brave-browser",
-    "install_url": "https://raw.githubusercontent.com/sabamdarif/Termux-AppStore/main/apps/Brave-browser/install.sh",
-    "uninstall_url": "https://raw.githubusercontent.com/sabamdarif/Termux-AppStore/main/apps/Brave-browser/uninstall.sh",
-    "logo_url": "https://raw.githubusercontent.com/sabamdarif/Termux-AppStore/main/apps/Brave-browser/logo.png"
-  },
-  {
     "app_name": "Cursor",
     "folder_name": "Cursor",
     "description": "Cursor is an AI-powered integrated development environment for Windows, macOS and Linux designed to enhance developer productivity by integrating advanced artificial intelligence features directly into the coding environment.",

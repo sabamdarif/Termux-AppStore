@@ -2,14 +2,14 @@
 
 supported_arch="aarch64"
 run_cmd="/opt/Signal-Unofficial/signal-desktop-unofficial --no-sandbox"
-version="v8.38.0"
+version="v8.39.3"
 app_type="distro"
 supported_distro="all"
 page_url="https://github.com/dennisameling/Signal-Desktop"
 working_dir="${distro_path}/root"
 
 # SHA256 of downloaded artifact(s); verified by download_file (Part C-bis).
-sha256="d151fb12ee72c3d8f60f808b7146b223b3c156140675747a9debd406dda7181f"
+sha256="a3410b027f05b98dff37c42aff4d9e259ec8d680007053bb99a1347eae49e9ae"
 
 progress_phase "prepare" 0 "Preparing..."
 
